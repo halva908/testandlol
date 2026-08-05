@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="testandloldraw.vcxproj" Id="d35f953f-12d9-47bd-ba3f-69396ae77ee5" />
+</Solution>
